@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+obj_dir/
+models/
+*.vcd
+*.saif
